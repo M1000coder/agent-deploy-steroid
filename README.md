@@ -2,7 +2,10 @@
 
 ![Agent Deploy Steroid hero](assets/hero.svg)
 
-**Plan an AI agent deployment: configure traffic and model prices, score production readiness, and generate a checklist, .env template and cost forecast.**
+**Forecast the production bill and the missing safeguards before you ship the agent.**
+
+> Proof: traffic × tokens × model prices with sensitivity analysis, a readiness score, checklist, .env template and config output.
+> **Try it: open `index.html`, enter expected traffic, read the monthly forecast.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
@@ -45,4 +48,3 @@ node tests/test.js
 ```
 
 The tests extract the exact engine script embedded in `index.html` and run assertions against it — what is tested is what ships.
-
